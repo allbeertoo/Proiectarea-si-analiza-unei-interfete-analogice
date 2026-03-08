@@ -1,0 +1,3 @@
+Marim domeniul .ac dec 
+masuram frecventa benzii 
+din 16.9 db scadem 3 db ,iar la 13.9 db frecventa benzii va fi de 2.2 MHZ>8khz

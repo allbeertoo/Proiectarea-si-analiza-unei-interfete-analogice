@@ -1,0 +1,1 @@
+PSRR a fost analizat separat pentru alimentarea pozitivă și cea negativă. În ambele cazuri, cu intrările diferențiale anulate și cu 1 V AC aplicat pe linia de alimentare, variația rezultată pe ieșire a fost −54 dB la frecvența de lucru de 8 kHz.

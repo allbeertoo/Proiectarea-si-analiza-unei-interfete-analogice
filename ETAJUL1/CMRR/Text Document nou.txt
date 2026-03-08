@@ -1,0 +1,2 @@
+Trebuie sa facem 2 circuite identice,dar una cu intrare diferentiala Va Vb,iar cealalta cu nod comun intre cele doua 
+Vom pun pinul pe iesirea celui diferential si vom imparti la cel de nod comun.Ducem cursorul la 8khz 

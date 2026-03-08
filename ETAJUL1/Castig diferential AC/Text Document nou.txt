@@ -1,0 +1,2 @@
+Doar comanda .ac dec 100 10 1Meg 
+Punem pinul strict pe iesire si observam un castig constant cuprins int 10hz si 100khz
