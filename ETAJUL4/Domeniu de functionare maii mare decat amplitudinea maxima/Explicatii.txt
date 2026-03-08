@@ -1,0 +1,66 @@
+Scopul acestei simulări este să verific că etajul 4 funcționează corect pentru amplitudinea maximă reală a semnalului de intrare, care în proiect este Ain = 0.75 V, și că domeniul de funcționare al etajului este mai mare decât această valoare.
+
+Cu alte cuvinte, vreau să demonstrez că semnalul meu de lucru se află în interiorul domeniului de funcționare, nu la limită.
+
+2. Ce înseamnă „domeniul de funcționare” în acest caz
+
+Pentru acest etaj (redresor activ cu amplificatoare operaționale), domeniul de funcționare este limitat de saturația amplificatoarelor operaționale.
+
+Etajul funcționează corect cât timp:
+
+ieșirile amplificatoarelor operaționale rămân departe de șinele de alimentare ±12 V
+
+nu apar platouri sau clipping pe ieșirea acestora
+
+Când apare un platou pe ieșirea unui AO, înseamnă că acesta a ajuns la limită și etajul nu mai funcționează liniar.
+
+3. Cum este realizată simularea
+
+Am realizat o simulare tranzitorie în care:
+
+amplitudinea semnalului de intrare este variată parametric, folosind comanda
+
+.step param Ain …
+
+semnalul de intrare este sinusoidal, iar frecvența este constantă
+
+sunt vizualizate simultan:
+
+tensiunea de intrare V(vin_r)
+
+ieșirea amplificatorului operațional critic V(u1_out)
+
+ieșirea etajului V(vout_r)
+
+Prin această simulare pot observa, într-un singur grafic, cum evoluează ieșirile circuitului atunci când amplitudinea intrării crește.
+
+4. De ce este important să urmăresc ieșirea U1
+
+Amplificatorul operațional U1 este cel care poate intra primul în saturație.
+De aceea, domeniul de funcționare al etajului este determinat de comportamentul lui U1.
+
+Atât timp cât V(u1_out):
+
+are formă sinusoidală
+
+nu prezintă porțiuni plate
+
+nu se „lipește” de un nivel constant
+
+înseamnă că amplificatorul funcționează în regim liniar.
+
+5. Ce se observă din grafic
+
+Din grafic se observă că:
+
+pentru amplitudinea nominală Ain = 0.75 V, toate semnalele sunt complet liniare
+
+ieșirea amplificatorului U1 este mult sub limitele de alimentare
+
+pe măsură ce Ain crește, ieșirea U1 crește proporțional
+
+
+limitarea apare doar pentru valori ale lui Ain mult mai mari (≈ 11–15 V), când apare un platou pe V(u1_out)
+
+
+Aceasta arată că Ain = 0.75 V se află mult sub limita domeniului de funcționare.

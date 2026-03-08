@@ -1,0 +1,2 @@
+In acest caz PSF de functionare il vom afla prin atribuirea unei valori la una dintre cele 4 surse.In cazul nostru,avem 5v.La oricare dintre surse am atribui valoarea 5v,valorile psf vor fi identice 
+Dar daca punem 1v fiecare va avea o valoare diferita

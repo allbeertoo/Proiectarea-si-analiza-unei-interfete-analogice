@@ -1,0 +1,2 @@
+introducem o simulare .tran 0 5m 2m 0.2u 
+AO este departe de saturatie,amplitudinea fiind mult sub +-12v

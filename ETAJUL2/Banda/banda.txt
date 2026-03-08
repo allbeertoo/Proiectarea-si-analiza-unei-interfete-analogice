@@ -1,0 +1,3 @@
+Avem aplitudinea magima la 8khz,cu o valoare de 5,27 db ,de acolo mergem in partea dreapta si stanga cu doua cursoare  la -3db 2.27db .In stanga vom avea 12,9khz si dreapta 4,9khz care ne da fix 8khz
+
+ 

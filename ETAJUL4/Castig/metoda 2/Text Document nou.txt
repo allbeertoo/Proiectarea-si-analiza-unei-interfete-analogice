@@ -1,0 +1,1 @@
+punem pini pe vout si pe vin.Masuram la maxim de la vout sus sus si vin jos jon minimul .Ne da -740 si 740 .Facem Av=vout/vin

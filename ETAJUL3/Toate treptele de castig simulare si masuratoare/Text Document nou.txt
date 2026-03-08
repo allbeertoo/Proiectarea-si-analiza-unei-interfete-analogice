@@ -1,0 +1,5 @@
+folosim comanda .ac dec 100 1 10Meg 
+
+Fixam cursorul la 1khz si masuram valoarea in dB la fiecare treapta 
+
+Masuratoarea s-a facut la 1khz pentru ca reprezinta frecventa de referinta in banda plata ,unde castigul este ractic constant si nu este afectat de diverse limitari de banda

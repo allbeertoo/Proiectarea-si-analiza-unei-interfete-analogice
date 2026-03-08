@@ -1,0 +1,2 @@
+Punem Un pin pe 2v si celalat pe 1 si vom observa un slope de -1
+si invers punem pe -2 si -1 si vom vedea un slope de 1 

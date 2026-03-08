@@ -1,0 +1,14 @@
+În analiza AC, pentru a găsi f-3db​, avem nevoie mai întâi de câștigul în bandă (midband gain), notat G0, adică valoarea câștigului în zona “platou” (aproape constantă).
+Fixama cursorul 1 pe 1khz si urcam deodata cu celalt cursor 2 pe aceeasi treapta dar la -3dB cursorul 2,unde vor fi valorile 7,10,13,16 (-3db la fiecare)
+cursorul doi 
+
+
+Am ales 1 kHz deoarece:
+
+Este în platou (câștigul este stabil, fără căderi vizibile).
+
+Este suficient de departe de zona foarte joasă (aproape de 0 Hz), unde uneori interpretarea poate fi mai puțin relevantă.
+
+Este suficient de departe de zona de frecvențe înalte unde începe scăderea câștigului din cauza limitărilor amplificatorului operațional.
+
+➡️ Important: 1 kHz nu este obligatoriu. Orice frecvență aleasă în zona plată a câștigului (ex: 100 Hz, 500 Hz, 2 kHz etc.) este corectă. Ideea este să fie o frecvență la care câștigul ≈ constant.
